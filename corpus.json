@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/colima/acts",
+ "path": "mexico/colima/acts",
+ "acts": 102,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Colima",
+ "code": "MX-COL",
+ "language": "es",
+ "coverage": "102 acts, 659 dated versions from 1917-10-23 to 2026-10-11",
+ "history": "in-force",
+ "history_from": "1917-10-23",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
